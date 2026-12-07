@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 婚礼视频"
+  short_description: "根据新人素材编写婚礼微电影剧本，生成参考图、视频提示词并验收成片"
+  default_prompt: "用 $guiji-wedding-mv 把我们在海边的故事做成 30 秒的婚礼 MV，先给我剧本、参考图清单和完整提示词。"

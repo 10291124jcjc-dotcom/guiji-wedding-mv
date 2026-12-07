@@ -1,0 +1,22 @@
+# AI 婚礼视频 Skill
+
+[![海边婚礼 MV：日落时新娘搭上新郎肩膀](assets/coastal-wedding-cover.jpg)](assets/coastal-wedding-demo.mp4)
+
+[观看完整配乐样片](assets/coastal-wedding-demo.mp4) · [下载 1080p MP4](https://raw.githubusercontent.com/10291124jcjc-dotcom/guiji-wedding-mv/main/assets/coastal-wedding-demo.mp4)
+
+这条海边婚礼 MV 用 MAGI-2 一次生成，包含海湾、新人登场、逆光靠近、牵手奔跑和蓝调结尾，之后在剪辑中加上配乐。成片 30.16 秒，16:9 横屏。 [查看实际切点和动作耗时](references/coastal-example.md)
+
+## 从新人素材到成片
+
+1. 用两位新人的照片和一段回忆出剧本。每段写起止时间、机位、动作起点、动作落点和切镜方式。
+2. 用 ImageGen 制作新人定妆和场景空景。按每个镜头需要选择正面、侧面或背面参考，必要时补双人站位图。
+3. 在一条 MAGI-2 提示词里绑定素材并写清分段动作。用 Renoise 核对当前生成参数，生成后检查人物、切点和关键动作，再配乐。 [看完整剧本和提示词](references/script-and-prompts.md)
+
+## 安装与调用
+
+1. 把仓库内容放到 Codex 的用户 Skill 目录，默认是 `~/.codex/skills/guiji-wedding-mv`。Windows 默认是 `%USERPROFILE%\.codex\skills\guiji-wedding-mv`。
+2. 在 Codex 中调用 `$guiji-wedding-mv`。提供两张新人照和一段故事即可先出剧本与提示词。制作参考图和视频时，需要相应的 ImageGen 和 MAGI-2 渠道。
+
+> 用 $guiji-wedding-mv 把我们第一次在雨夜共撑一把伞的经历，做成 20 秒横屏婚礼 MV。先给我剧本、参考图清单和完整提示词。
+
+[查看 Skill](SKILL.md)
