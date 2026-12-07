@@ -1,8 +1,8 @@
 # AI 婚礼视频 Skill
 
-[![海边婚礼 MV：日落时新娘搭上新郎肩膀](assets/coastal-wedding-cover.jpg)](assets/coastal-wedding-demo.mp4)
+https://github.com/user-attachments/assets/2a6220cc-0837-4924-abdf-1922519d23d3
 
-[查看完整配乐样片文件](assets/coastal-wedding-demo.mp4) · [下载 1080p MP4](https://raw.githubusercontent.com/10291124jcjc-dotcom/guiji-wedding-mv/main/assets/coastal-wedding-demo.mp4)
+[下载 1080p MP4](https://raw.githubusercontent.com/10291124jcjc-dotcom/guiji-wedding-mv/main/assets/coastal-wedding-demo.mp4)
 
 这条海边婚礼 MV 用 MAGI-2 一次生成，包含海湾、新人登场、逆光靠近、牵手奔跑和蓝调结尾，之后在剪辑中加上配乐。成片 30.16 秒，16:9 横屏。 [查看实际切点和动作耗时](references/coastal-example.md)
 
